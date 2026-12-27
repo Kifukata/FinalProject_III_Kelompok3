@@ -8,7 +8,7 @@ Dokumentasi pembagian tugas dan tanggung jawab setiap anggota dalam pengerjaan p
 
 | No. | Nama Anggota | NIM | Tugas dan Tanggung Jawab |
 |:---:|---|---|---|
-| 1 | Aldino Jonathan | 13020240089 | [Deskripsi tugas] |
+| 1 | Aldino Jonathan | 13020240089 | T11,T12,T13,T14,T25|
 | 2 | Ihyanul Hakim | 13020240115 | [Deskripsi tugas] |
 | 3 | Muh. Fajrin | 13020240117 | [Deskripsi tugas] |
 | 4 | Muhammad Fadhil Aqila Salzabil | 13020240302 | [Deskripsi tugas] |
