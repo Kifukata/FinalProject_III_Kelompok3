@@ -10,7 +10,7 @@ Dokumentasi pembagian tugas dan tanggung jawab setiap anggota dalam pengerjaan p
 |:---:|---|---|---|
 | 1 | Aldino Jonathan | 13020240089 | T11,T12,T13,T14,T25|
 | 2 | Ihyanul Hakim | 13020240115 | T15, T16, T17, T18, T19 |
-| 3 | Muh. Fajrin | 13020240117 | [Deskripsi tugas] |
+| 3 | Muh. Fajrin | 13020240117 | T03, T05, T22|
 | 4 | Muhammad Fadhil Aqila Salzabil | 13020240302 | [Deskripsi tugas] |
 | 5 | Ahmad Farhansyah Mulyadi | 13020240310 | [Deskripsi tugas] |
 
